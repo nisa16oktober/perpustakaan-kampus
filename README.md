@@ -33,5 +33,4 @@ Sistem Informasi Perpustakaan Kampus merupakan aplikasi berbasis web yang diranc
 ## Repository
 https://github.com/nisa16oktober/perpustakaan-kampus
 
-## Live Demo
-Belum tersedia.
+
